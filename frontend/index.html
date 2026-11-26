@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Full-Stack App — ЛР №15</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Облачное Full-Stack приложение</h1>
+      <div id="status-badge" class="badge pending">Проверка соединения с API...</div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Авторизация</h2>
+        <div class="auth-grid">
+          <form id="register-form">
+            <h3>Регистрация</h3>
+            <input type="text" id="reg-username" placeholder="Имя пользователя" required />
+            <input type="email" id="reg-email" placeholder="Email" required />
+            <input type="password" id="reg-password" placeholder="Пароль" required />
+            <button type="submit">Создать аккаунт</button>
+          </form>
+
+          <form id="login-form">
+            <h3>Вход</h3>
+            <input type="email" id="login-email" placeholder="Email" required />
+            <input type="password" id="login-password" placeholder="Пароль" required />
+            <button type="submit">Войти</button>
+          </form>
+        </div>
+        <p id="auth-message" class="info-text"></p>
+      </section>
+
+      <section class="card">
+        <h2>Добавить запись в облачную БД</h2>
+        <form id="item-form">
+          <input type="text" id="item-title" placeholder="Название задачи / записи" required />
+          <textarea id="item-desc" placeholder="Описание (необязательно)"></textarea>
+          <button type="submit">Сохранить в БД</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="list-header">
+          <h2>Записи из облачной базы данных</h2>
+          <button id="refresh-btn" class="secondary-btn">Обновить</button>
+        </div>
+        <ul id="items-list" class="items-list"></ul>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
