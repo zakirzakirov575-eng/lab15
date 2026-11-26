@@ -1,6 +1,6 @@
 const API_BASE_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
   ? 'http://localhost:5000/api'
-  : 'https://your-backend-service.onrender.com/api';
+  : 'https://lab15-s4u2.onrender.com/api';
 
 let authToken = localStorage.getItem('jwt_token') || '';
 
